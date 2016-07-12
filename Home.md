@@ -9,4 +9,4 @@ Where do we want to go to?
 2. A User can see what is in their virtual-foodstorage
 3. One element in the virtual-foodstorage contains: the name, the unit, the amount and the expiredate
 
-What is possible?
+What is possible now?
