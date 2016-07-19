@@ -7,8 +7,6 @@ A onlineKuehlschrank is a webapplication where registrated users have the possib
 7. A user can change his password, username and email-adress
 8. A element in the virtual-foodstorage which the expiredate has exceeded will be marked as red
 9. A element in the virtual-foodstorage which the expiredate will be in a week is marked as yellow
-10. 
-11. 
 
 # What is possible now?
 1. _A user can sign in and sign up_
