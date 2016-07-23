@@ -4,6 +4,7 @@ A onlineKuehlschrank is a webapplication where registrated users have the possib
 
 # Where do we want to go to?
 1. A user can change his password, username and email-adress
+1. On the mainpage the user will see some recipe suggestion for the daytime(breakfast, lunch, dinner, snack)
 1. A user can search for recipes
 1. A user can rate recipes
 1. A user can add a new recipe for his own
