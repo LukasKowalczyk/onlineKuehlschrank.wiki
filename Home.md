@@ -6,6 +6,8 @@ A onlineKuehlschrank is a webapplication where registrated users have the possib
 1. A user can define his favorit food, and he will be informed when some of his favoirt is empty.
 1. A user can change his default language, password, username and email-adress
 1. On the main page the user will see some recipe suggestion for the daytime(breakfast, lunch, dinner, snack)
+1. A user can send an other user an shoppinglist.
+1. A user can add an other user to his frindelist.
 1. A user can search for recipes
 1. A user can rate recipes
 1. A user can add a new recipe for his own
