@@ -3,7 +3,6 @@
 A onlineKuehlschrank is a webapplication where registrated users have the possibility to manage their virtual-foodstorage.
 
 # Where do we want to go to?
-1. Each food with diferent expiredates must be a separted line in the user storage
 1. There will be a difernce between expiry-date an expiration-date
 1. A user can define his favorit food, and he will be informed when some of his favoirt is empty.
 1. A user can change his default language, password, username and email-adress
@@ -24,3 +23,4 @@ A onlineKuehlschrank is a webapplication where registrated users have the possib
 1. _A user can search by name or code for food bei edit or add a foodstorage_
 1. _A element in the virtual-foodstorage which the expiredate has exceeded will be marked with an warning-symbol_
 1. _A element in the virtual-foodstorage which the expiredate will be in a week is marked with an info-symbol_
+1. _Each food with diferent expiredates must be a separted line in the user storage_
