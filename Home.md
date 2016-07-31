@@ -3,7 +3,6 @@
 A onlineKuehlschrank is a webapplication where registrated users have the possibility to manage their virtual-foodstorage.
 
 # Where do we want to go to?
-1. There will be a difernce between expiry-date an expiration-date
 1. A user can define his favorit food, and he will be informed when some of his favoirt is empty.
 1. A user can change his default language, password, username and email-adress
 1. On the main page the user will see some recipe suggestion for the daytime(breakfast, lunch, dinner, snack)
