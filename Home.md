@@ -3,17 +3,19 @@
 A onlineKuehlschrank is a webapplication where registrated users have the possibility to manage their virtual-foodstorage.
 
 # Where do we want to go to?
-1. A user can define his favorit food with an amount, and he will be informed when some of his favoirt is empty.
+1. A user can define his favorit food with an amount, and he will be informed when some of his favoirt is/will be empty.
 1. A user can change his default language, password, username and email-adress
 1. On the main page the user will see some recipe suggestion for the daytime(breakfast, lunch, dinner, snack)
-1. A user can send an other user an shoppinglist.
-1. A user can add an other user to his frindelist.
-1. A user can search for recipes
-1. A user can rate recipes
-1. A user can add a new recipe for his own
-1. A user can share the recipes with other users
-1. The user get an suggestion for a recipe with ingredients that are expired or will be expired in a week
-1. When a user decide to cook a recipe, he will get a shopping list with ingredients that the user don't have in his storage via email.
+1. The shoppinglist is a temporarly website.
+1. The ingredients of the shoppinglist can be markt as buyed or not available.
+1. A user can send another user a link to a shoppinglist.
+1. A user can add another user to his frindelist.
+1. A user can search for recipes.
+1. A user can rate recipes.
+1. A user can add a new recipe for his own.
+1. A user can share the recipes with other users.
+1. The user get an suggestion for a recipe with ingredients that are expired or will be expired in a week.
+1. When a user decide to cook a recipe, he will get a shoppinglist with ingredients that the user don't have in his storage via email.
 
 # What is possible now?
 1. _A user can sign in and sign up_
