@@ -16,7 +16,6 @@ A onlineKuehlschrank is a webapplication where registrated users have the possib
 1. A user can share the recipes with other users.
 1. The user get an suggestion for a recipe with ingredients that are expired or will be expired in a week.
 1. When a user decide to cook a recipe, he will get a link to his shoppinglist via email. 
-1. The ingredients of a recipe from the user, that he don't have or not enough of the ingredients in his storage .
 
 # What is possible now?
 1. _A user can sign in and sign up_
